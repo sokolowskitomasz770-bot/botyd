@@ -1,0 +1,14 @@
+name: ADuel
+version: 1.0
+main: pl.aduel.ADuel
+api-version: '1.21'
+depend: [Citizens]
+commands:
+  aduel:
+    description: Menu walki z botem
+    usage: /aduel [arena|start|stop]
+permissions:
+  aduel.use:
+    default: true
+  aduel.arena:
+    default: op
