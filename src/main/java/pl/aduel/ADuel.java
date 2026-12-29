@@ -250,7 +250,7 @@ public class ADuel extends JavaPlugin implements Listener {
     private void kit(PlayerInventory inv) {
         inv.clear();
         inv.setItem(0, weapon());
-        if (armored()) armor(inv);
+        if (armored()) armor(player.getEquipment());
         if (mode == Mode.TOPOR) inv.setItemInOffHand(item(Material.SHIELD));
         if (mode == Mode.UHC) inv.setItem(1, new ItemStack(Material.GOLDEN_APPLE, 5));
         if (mode == Mode.LUK) inv.setItem(8, new ItemStack(Material.ARROW, 64));
